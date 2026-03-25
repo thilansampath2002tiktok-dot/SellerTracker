@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Tracker | Secure Accounting for Small Businesses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F172A', // Slate 900
+                        accent: '#38BDF8',  // Sky 400
+                        whatsapp: '#25D366',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-up': 'slideUp 0.8s ease-out forwards',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideUp: {
+                            '0%': { transform: 'translateY(20px)', opacity: '0' },
+                            '100%': { transform: 'translateY(0)', opacity: '1' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.1) 0%, rgba(15, 23, 42, 1) 100%);
+        }
+    </style>
+</head>
+<body class="bg-primary text-slate-200 font-sans antialiased overflow-x-hidden">
+
+    <!-- Header/Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <!-- SVG Logo Implementation -->
+                <div class="flex items-center">
+                    <svg class="h-10 w-auto" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Top Part (Cyan Gradient) -->
+                        <path d="M22 15C18 15 16 17 16 21V28C16 32 14 32 14 32C14 32 16 32 16 36V43C16 47 18 49 22 49" stroke="#00C0D4" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M28 28L32 37M39 28L35 37" stroke="#00C0D4" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M30 33.5L37 31.5" stroke="#00C0D4" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M43 15C47 15 49 17 49 21V28C49 32 51 32 51 32" stroke="#00C0D4" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M51 32C51 32 49 32 49 36V43C49 47 47 49 43 49" stroke="#00C0D4" stroke-width="4" stroke-linecap="round"/>
+                        
+                        <!-- Bottom Part (Navy Blue) -->
+                        <path d="M22 42C18 42 16 44 16 48V55C16 59 14 59 14 59C14 59 16 59 16 63V70C16 74 18 76 22 76" stroke="#0D2E54" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M28 55L32 64M39 55L35 64" stroke="#0D2E54" stroke-width="3" stroke-linecap="round"/>
+                        <path d="M30 60.5L37 58.5" stroke="#0D2E54" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M43 42C47 42 49 44 49 48V55C49 59 51 59 51 59" stroke="#0D2E54" stroke-width="4" stroke-linecap="round"/>
+                        <path d="M51 59C51 59 49 59 49 63V70C49 74 47 76 43 76" stroke="#0D2E54" stroke-width="4" stroke-linecap="round"/>
+                    </svg>
+                    <div class="ml-2 leading-none">
+                        <div class="text-2xl font-black text-white tracking-widest uppercase">Syntax</div>
+                        <div class="text-[10px] font-bold text-accent tracking-[0.4em] uppercase">Solutions</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#features" class="hover:text-accent transition-colors">Features</a>
+                <a href="#contact" class="hover:text-accent transition-colors">Contact</a>
+                <a href="https://mega.nz/file/FvgjkR4D#-F4yLzYW6l5Go0xmdYFbEB3M9YDs0NmRIBXtljpTlXg" target="_blank" rel="noopener" class="bg-accent/10 text-accent border border-accent/20 px-5 py-2 rounded-full font-medium hover:bg-accent hover:text-primary transition-all duration-300">
+                    Get Started
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button (Hamburger) - For simplicity, we just keep it simple or implement a toggle -->
+            <button class="md:hidden text-slate-200 hover:text-accent">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative pt-48 pb-32 md:pt-40 md:pb-40 hero-gradient">
+        <div class="container mx-auto px-6 text-center lg:text-left flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2 space-y-8 animate-fade-in">
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight">
+                    Empower your business with <span class="text-accent">Seller Tracker.</span>
+                </h1>
+                <p class="text-xl text-slate-400 max-w-xl mx-auto lg:mx-0">
+                    The ultimate accounting and invoicing tool for small businesses. Track profits, send professional WhatsApp invoices, and keep your data 100% secure and offline.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="https://mega.nz/file/FvgjkR4D#-F4yLzYW6l5Go0xmdYFbEB3M9YDs0NmRIBXtljpTlXg" target="_blank" rel="noopener" class="inline-flex items-center justify-center bg-accent text-primary px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:scale-105 transition-all duration-300 shadow-xl shadow-accent/20 group">
+                        <i class="fa-solid fa-download mr-2 group-hover:animate-bounce"></i>
+                        Download Free Version
+                    </a>
+                </div>
+                <p class="text-slate-500 text-sm">🔥 <span class="text-accent font-bold">Special Offer:</span> Get PRO version with Cloud Backup for just Rs. 500 (Lifetime)!</p>
+            </div>
+            
+            <div class="lg:w-1/2 animate-slide-up">
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-accent to-blue-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <div class="relative bg-slate-800 rounded-2xl overflow-hidden border border-slate-700 shadow-2xl animate-float">
+                        <img src="mockup.png" alt="Syntax Solutions Interface Mockup" class="w-full h-auto transform group-hover:scale-105 transition-transform duration-700">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-24 bg-slate-900/50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 space-y-4">
+                <h2 class="text-accent font-bold tracking-widest uppercase text-sm">Main Features</h2>
+                <h3 class="text-4xl md:text-5xl font-bold text-white">Designed for Small Businesses</h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="glass p-8 rounded-2xl hover:border-accent/30 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-file-invoice text-2xl text-accent"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Branded WhatsApp Invoices</h4>
+                    <p class="text-slate-400 leading-relaxed">
+                        Send professional PDF invoices with your logo and address directly to clients via WhatsApp. Enhance your brand identity instantly.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="glass p-8 rounded-2xl hover:border-accent/30 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-chart-line text-2xl text-accent"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Profit & Loss Tracking</h4>
+                    <p class="text-slate-400 leading-relaxed">
+                        Instantly view your income, actual profits, and credit sales from customers through a powerful, real-time dashboard.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="glass p-8 rounded-2xl hover:border-accent/30 transition-all duration-300 group">
+                    <div class="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-shield-halved text-2xl text-accent"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">100% Offline & Secure</h4>
+                    <p class="text-slate-400 leading-relaxed">
+                        Works without internet. Your valuable data is stored locally on your computer, ensuring total privacy and constant accessibility.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/Footer Section -->
+    <footer id="contact" class="pt-24 pb-12 border-t border-slate-800">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-16">
+                <div class="md:w-1/2 space-y-6">
+                    <div class="flex items-center">
+                        <svg class="h-8 w-auto" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 15C18 15 16 17 16 21V28C16 32 14 32 14 32C14 32 16 32 16 36V43C16 47 18 49 22 49" stroke="#00C0D4" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M28 28L32 37M39 28L35 37" stroke="#00C0D4" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M43 15C47 15 49 17 49 21V28C49 32 51 32 51 32" stroke="#00C0D4" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M51 32C51 32 49 32 49 36V43C49 47 47 49 43 49" stroke="#00C0D4" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M22 42C18 42 16 44 16 48V55C16 59 14 59 14 59C14 59 16 59 16 63V70C16 74 18 76 22 76" stroke="#0D2E54" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M28 55L32 64M39 55L35 64" stroke="#0D2E54" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M43 42C47 42 49 44 49 48V55C49 59 51 59 51 59" stroke="#0D2E54" stroke-width="4" stroke-linecap="round"/>
+                            <path d="M51 59C51 59 49 59 49 63V70C49 74 47 76 43 76" stroke="#0D2E54" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                        <div class="ml-2 leading-none">
+                            <div class="text-xl font-black text-white tracking-widest uppercase">Syntax</div>
+                            <div class="text-[8px] font-bold text-accent tracking-[0.4em] uppercase">Solutions</div>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 max-w-sm">
+                        Dedicated support for Seller Tracker users. Empowering small businesses with secure, offline accounting and professional invoicing tools.
+                    </p>
+                </div>
+
+                <div class="md:w-1/2 flex flex-col sm:flex-row gap-6">
+                    <div class="flex-1 glass p-6 rounded-2xl">
+                        <h5 class="text-slate-200 font-bold mb-4">Support Channels</h5>
+                        <div class="space-y-4">
+                            <a href="https://wa.me/94714541542" target="_blank" rel="noopener" class="flex items-center space-x-3 text-whatsapp font-medium hover:underline">
+                                <i class="fa-brands fa-whatsapp text-xl"></i>
+                                <span>+94 71 4541 542</span>
+                            </a>
+                            <a href="mailto:syntaxsolutions01@gmail.com" class="flex items-center space-x-3 text-accent font-medium hover:underline">
+                                <i class="fa-solid fa-envelope text-xl"></i>
+                                <span>syntaxsolutions01@gmail.com</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-slate-800/50 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500 font-medium">
+                <p>&copy; 2026 Syntax Solutions. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-accent">Privacy Policy</a>
+                    <a href="#" class="hover:text-accent">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
